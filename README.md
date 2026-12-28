@@ -8,9 +8,9 @@
 
 # Introduction
 Problem statement 
--Muslims may struggle to identify which store contains halal-certified food outlets inside large shopping malls
--Halal certification information not always shown on Mall directory
--Consumers may need to visit multiple website or word of mouth to determine halal status
+- Muslims may struggle to identify which store contains halal-certified food outlets inside large shopping malls
+- Halal certification information not always shown on Mall directory
+- Consumers may need to visit multiple website or word of mouth to determine halal status
 
 ## Objectives
 - Develop FLutter based mobile app that provides directory of food outlets in selected shopping malls in Malaysia
