@@ -37,15 +37,6 @@ Problem statement
 - Customer Reviews
 - Search Outlet
 
-  | Feature | Description |
-|---|---|
-| Mall Directory | Browse available shopping malls. |
-| Mall Search | Search malls by name. |
-| Halal Filter | Filter outlets by halal status. |
-| Outlet Details | View restaurant information. |
-| Customer Reviews | View ratings and reviews. |
-| Favourites | Save preferred outlets. |
-
 # Features & Functionalities
 
 
