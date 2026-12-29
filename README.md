@@ -40,7 +40,8 @@ Problem statement
 # 7. UI Mock Up
 
 Home page
-<img width="1140" height="2380" alt="image" src="https://github.com/user-attachments/assets/7ecf3189-0f8a-4fe0-8f5a-9d5d06547943" />
+<img width="1140" height="2380" alt="image" src="https://github.com/user-attachments/assets/70205cd0-0d2b-4556-907e-e1544f2c862d" />
+
 
 Mall List page
 <img width="1140" height="2380" alt="image" src="https://github.com/user-attachments/assets/ccc77018-7985-4e3c-99e6-57b01c0ff4b6" />
