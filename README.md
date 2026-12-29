@@ -3,8 +3,8 @@
 2. MUHAMMAD AMAR MUSTAKIM BIN AHMAD PUAAD
 3. 
 
-# 2. Project title: HalalMall
--App where it filters out certified halal, non-halal and Muslim friendly (not confirmed). User can also see the review based on the google review 
+# 2. Project title: MYHalalMall
+-App where it filters out certified halal, non-halal and no confirmation. User can also see the review based on the google review 
 
 # 3. Introduction
 Problem statement 
