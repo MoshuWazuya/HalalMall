@@ -1,32 +1,32 @@
-### Group Members
+### 1. Group Members
 1. MOHAMAD WAZIR BIN NORDIN 2215353
 2. MUHAMMAD AMAR MUSTAKIM BIN AHMAD PUAAD
 3. 
 
-# Project title: HalalMall
+# 2. Project title: HalalMall
 -App where it filters out certified halal, non-halal and Muslim friendly (not confirmed). User can also see the review based on the google review 
 
-# Introduction
+# 3. Introduction
 Problem statement 
 - Muslims may struggle to identify which store contains halal-certified food outlets inside large shopping malls
 - Halal certification information not always shown on Mall directory
 - Consumers may need to visit multiple website or word of mouth to determine halal status
 
-## Objectives
+## 4. Objectives
 - Develop FLutter based mobile app that provides directory of food outlets in selected shopping malls in Malaysia
 - Implement filtering system that put food outlets in categories according to halal certification and available status information.
 - Integrate Customer review and rating information from Google to help users evaluate food outlets.
 - Provide simple user interface that allows user to search, explore and access halal certified information efficiently.
 
 
-# Target User
+# 5. Target Users
 - Muslim Consumers
 - Families
 - Mall shoppers
 - Food enthusiasts
 - Tourists
 
-# Features & Functionalities
+# 6. Features & Functionalities
 
 - Mall Directory
 - Mall Search
@@ -37,18 +37,43 @@ Problem statement
 - Customer Reviews
 - Search Outlet
 
-# Features & Functionalities
+# 7. UI Mock Up
+
+Home page
+<img width="1140" height="2380" alt="image" src="https://github.com/user-attachments/assets/7ecf3189-0f8a-4fe0-8f5a-9d5d06547943" />
+
+Mall List page
+<img width="1140" height="2380" alt="image" src="https://github.com/user-attachments/assets/ccc77018-7985-4e3c-99e6-57b01c0ff4b6" />
+
+Favourite food outlet page
+<img width="1140" height="2380" alt="image" src="https://github.com/user-attachments/assets/af383e93-7ff9-44df-9d46-fa969e89779a" />
+
+List of Food Outlets page
+<img width="1140" height="2380" alt="image" src="https://github.com/user-attachments/assets/f92efef6-62ad-4acb-9e2e-b7b4c33181c9" />
+
+Information page popup
+<img width="1140" height="2380" alt="image" src="https://github.com/user-attachments/assets/f2de82ab-d171-47d2-906b-6ca6de417bf8" />
 
 
-# Architecture / Technical Design
+
+# 8. Architecture / Technical Design
 
 - Frontend: Flutter
 - Programming Language: Dart
 - Database: Firebase Firestore
 
-# Data Model
+# 9. Data Model Diagram
 - Malls
 - Users
+  
+# 10. Flowchart
+<img width="545" height="820" alt="image" src="https://github.com/user-attachments/assets/af86d672-a48d-42ad-a113-5e4aac2635a1" />
+
+
+# 11. References
+JAKIM Halal Malaysia : 
+Google Maps Platform: 
+
 
 
 
