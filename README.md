@@ -53,6 +53,7 @@ List of Food Outlets page
 <img width="1140" height="2380" alt="image" src="https://github.com/user-attachments/assets/f92efef6-62ad-4acb-9e2e-b7b4c33181c9" />
 
 Information page popup
+
 <img width="337" height="789" alt="image" src="https://github.com/user-attachments/assets/69fa3b52-f4d6-4590-b0ec-05db53631cb9" />
 
 
