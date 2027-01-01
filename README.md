@@ -4,7 +4,7 @@
 3. MUHAMMAD FIKRI HAZIQ BIN ZAKI 2328631
 
 # 2. Project title: MYHalalMall
--App where it filters out certified halal, non-halal and no confirmation. User can also see the review based on the google review 
+-App where it filters out certified halal, non-halal and no confirmation for food outlet inside Malaysia's Mall. User can also see the review based on the google review 
 
 # 3. Introduction
 Problem statement 
