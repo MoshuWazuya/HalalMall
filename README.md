@@ -1,7 +1,7 @@
 ### 1. Group Members
 1. MOHAMAD WAZIR BIN NORDIN 2215353
-2. MUHAMMAD AMAR MUSTAKIM BIN AHMAD PUAAD
-3. 
+2. MUHAMMAD AMAR MUSTAKIM BIN AHMAD PUAAD 2210965
+3. MUHAMMAD FIKRI HAZIQ BIN ZAKI 2328631
 
 # 2. Project title: MYHalalMall
 -App where it filters out certified halal, non-halal and no confirmation. User can also see the review based on the google review 
